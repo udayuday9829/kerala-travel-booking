@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>God's Own Kerala | Travel & Explore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo"><span>🌴</span> KERALA<span class="logo-dot">.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#packages">Packages</a>
+    <a href="#bookings">My Bookings</a>
+  </nav>
+  <a href="#packages" class="nav-btn">Explore Trips ↗</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="eyebrow">WELCOME TO GOD'S OWN COUNTRY</span>
+    <h1>Discover the<br><em>Magic of Kerala.</em></h1>
+    <p>From peaceful backwaters to misty mountains, your unforgettable journey begins here.</p>
+    <a href="#destinations" class="primary-btn">Explore Kerala <span>→</span></a>
+    <div class="hero-note">🌿 Nature · Culture · Adventure · Memories</div>
+  </div>
+  <div class="hero-side-text">EXPERIENCE THE EXTRAORDINARY</div>
+</section>
+
+<section class="search-section">
+  <div class="search-heading">
+    <span class="eyebrow">PLAN YOUR JOURNEY</span>
+    <h2>Where would you like to go?</h2>
+  </div>
+  <div class="search-box">
+    <div class="search-field">
+      <label>DESTINATION</label>
+      <input id="searchDestination" type="text" placeholder="Try Munnar, Alleppey...">
+    </div>
+    <div class="search-field">
+      <label>TRAVEL DATE</label>
+      <input id="searchDate" type="date">
+    </div>
+    <div class="search-field">
+      <label>TRAVELLERS</label>
+      <select id="searchGuests">
+        <option value="1">1 Traveller</option>
+        <option value="2" selected>2 Travellers</option>
+        <option value="3">3 Travellers</option>
+        <option value="4">4 Travellers</option>
+        <option value="5">5 Travellers</option>
+        <option value="6">6 Travellers</option>
+      </select>
+    </div>
+    <button class="search-btn" id="searchBtn">Find Trips →</button>
+  </div>
+</section>
+
+<section class="section" id="destinations">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">PLACES THAT FEEL LIKE PARADISE</span>
+      <h2>Explore beautiful destinations</h2>
+    </div>
+    <p>Every corner of Kerala has a story waiting to be discovered.</p>
+  </div>
+
+  <div class="destination-grid">
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?w=900" alt="Munnar tea gardens">
+      <div class="destination-info"><span>HILL STATION</span><h3>Munnar</h3><p>Tea gardens & misty mountains</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=900" alt="Alleppey backwaters">
+      <div class="destination-info"><span>BACKWATERS</span><h3>Alleppey</h3><p>Houseboats & peaceful waters</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900" alt="Varkala beach">
+      <div class="destination-info"><span>BEACH ESCAPE</span><h3>Varkala</h3><p>Cliffs, beaches & sunsets</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=900" alt="Wayanad nature">
+      <div class="destination-info"><span>WILD NATURE</span><h3>Wayanad</h3><p>Forests & waterfalls</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1600100397608-f010e8d7b5b7?w=900" alt="Kochi heritage">
+      <div class="destination-info"><span>CULTURE & HERITAGE</span><h3>Kochi</h3><p>Art, history & local life</p></div>
+    </article>
+    <article class="destination-card">
+      <img src="https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=900" alt="Thekkady greenery">
+      <div class="destination-info"><span>WILDLIFE</span><h3>Thekkady</h3><p>Wildlife & spice plantations</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="packages-section" id="packages">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">HANDPICKED EXPERIENCES</span>
+      <h2>Find your perfect getaway</h2>
+    </div>
+    <p>Thoughtfully planned trips for every kind of traveller.</p>
+  </div>
+  <div class="filter-row">
+    <button class="filter-btn active" data-filter="All">All Trips</button>
+    <button class="filter-btn" data-filter="Hill Station">Hill Stations</button>
+    <button class="filter-btn" data-filter="Backwaters">Backwaters</button>
+    <button class="filter-btn" data-filter="Beach">Beaches</button>
+    <button class="filter-btn" data-filter="Nature">Nature</button>
+  </div>
+  <div class="package-grid" id="packageGrid"></div>
+  <p class="empty-message" id="emptyMessage" hidden>No trips found. Try another destination or category.</p>
+</section>
+
+<section class="booking-section" id="bookings">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">YOUR TRAVEL JOURNEY</span>
+      <h2>My Bookings</h2>
+    </div>
+    <p>View your reservations and keep your travel plans organised.</p>
+  </div>
+  <div id="bookingList" class="booking-list"></div>
+</section>
+
+<section class="quote-section">
+  <span>“</span>
+  <h2>Come as a traveller.<br>Leave with a story.</h2>
+  <p>Kerala is not just a destination. It is a feeling.</p>
+  <a href="#packages" class="primary-btn">Start Your Journey →</a>
+</section>
+
+<footer>
+  <a href="#" class="logo">🌴 KERALA<span class="logo-dot">.</span></a>
+  <p>Discover more. Travel better. Experience Kerala.</p>
+  <small>© 2026 God's Own Kerala · Student Frontend Project</small>
+</footer>
+
+<div class="modal" id="bookingModal">
+  <div class="modal-card">
+    <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+    <span class="eyebrow">YOUR KERALA EXPERIENCE</span>
+    <h2>Book your trip</h2>
+    <div id="selectedTrip" class="selected-trip"></div>
+    <form id="bookingForm">
+      <input type="hidden" id="tripId">
+      <label for="travellerName">Full Name</label>
+      <input id="travellerName" type="text" placeholder="Enter your name" required>
+      <label for="travellerEmail">Email Address</label>
+      <input id="travellerEmail" type="email" placeholder="Enter your email" required>
+      <label for="travellerPhone">Phone Number</label>
+      <input id="travellerPhone" type="tel" placeholder="10-digit phone number" pattern="[0-9]{10}" required>
+      <div class="form-row">
+        <div>
+          <label for="bookingDate">Travel Date</label>
+          <input id="bookingDate" type="date" required>
+        </div>
+        <div>
+          <label for="bookingGuests">Travellers</label>
+          <select id="bookingGuests">
+            <option value="1">1</option><option value="2">2</option>
+            <option value="3">3</option><option value="4">4</option>
+            <option value="5">5</option><option value="6">6</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="search-btn full-btn">Confirm Booking →</button>
+    </form>
+    <p class="demo-note">Demo project: no real payment will be collected.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
